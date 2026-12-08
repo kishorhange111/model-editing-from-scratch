@@ -1,0 +1,51 @@
+{
+ "cmd": "edit",
+ "model": "openai-community/gpt2-xl",
+ "out": "/content/out/edit/gpt2-xl",
+ "cache": "/content/edit_cache",
+ "n": 300,
+ "n_noise": 5,
+ "gen": 100,
+ "memit_sizes": [
+  10,
+  100
+ ],
+ "seq": true,
+ "cov_tokens": 200000,
+ "templates": [
+  "{}",
+  "The same goes for the \"fear-based\". {}",
+  "The most recent report by the World Health Organization (WHO. {}",
+  "Therefore, I have no doubt that the next time the. {}",
+  "Therefore, the most important factor is that you must be. {}",
+  "Because the first thing you do is to make sure you. {}",
+  "Because it's a new year. We're going to. {}",
+  "I don't think that's a good thing for the. {}",
+  "I have been a fan of the series for a while. {}",
+  "You'll be able to use the \"Save for Later. {}",
+  "You can't get away with that.\"\n\nBut. {}"
+ ],
+ "rome": {
+  "layer": 17,
+  "steps": 20,
+  "lr": 0.5,
+  "clamp": 4.0,
+  "kl": 0.0625,
+  "wd": 0.5
+ },
+ "memit": {
+  "layers": [
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "steps": 20,
+  "lr": 0.5,
+  "clamp": 0.75,
+  "kl": 0.0625,
+  "wd": 0.5,
+  "lam": 20000.0
+ }
+}
